@@ -1,0 +1,81 @@
+#one{
+    background-color: rgb(52, 52, 52);
+    height: 300px;
+    width: 100%;
+    color: aliceblue;
+    text-align: center;
+}
+#butone{
+    background-color:rgb(18, 187, 254);
+    color: black;
+}
+#subone{
+    height: 15%;
+    width: 100%;
+    background-color: rgb(216, 196, 165);
+    color: rgb(56, 53, 53)
+}
+#subsubone{
+    width: 15%;
+    margin: 20px;
+    text-align: left;
+    height: 15%;
+    
+}
+#subsubtwo{
+    text: 35px;
+    display: inline;
+    width: 85%;
+    margin-left: 20%;
+    margin-top: 0%;
+    text-align: center;
+}
+#about{
+    margin-left:40px;
+    margin-top: 0%;
+}             
+#service{
+
+    margin-left: 40px;
+    margin-top: 0%;
+}             
+#skills{
+    display: inline;
+    margin-left: 40px;
+    margin-top: 0%;
+}             
+#test{
+    display: inline;
+    margin-left: 40px;
+    margin-top: 0%;
+}             
+#expricence{
+    display: inline;
+    margin-left: 40px;
+    padding-top: 0%;
+}             
+#work{
+    display: inline;
+    margin-left: 40px;
+    margin-top: 0%;
+}             
+#blog{
+    display: inline;
+    margin-left: 40px;
+    margin-top: 0%;
+}             
+#contact{
+    display: inline;
+    margin-left: 40px;
+    margin-top: 0%;
+}      
+#two{
+    color: rgb(51, 56, 56);
+    text-align: left;
+    text size: 35px;
+    
+}
+#buttwo{
+    background-color:rgb(18, 187, 254);
+    color: black;
+}
